@@ -1,4 +1,5 @@
-![Scoop Dash banner](banner_pink.svg)
+[images.zip](https://github.com/user-attachments/files/35692824/images.zip)
+![Scoop Dash banner](images/banner_pink.svg)
 
 # 🍦 Case Study: Scoop Dash
 
@@ -9,7 +10,7 @@
 ## 📚 Table of Contents
 
 - [Business Task](#business-task)
-- [Dataset and Entity Relationship Diagram](#dataset-and-entity-relationship-diagram)
+- [Entity Relationship Diagram](#entity-relationship-diagram)
 - [Repository Files](#repository-files)
 - [Data Cleaning and Transformation](#data-cleaning-and-transformation)
 - [Solution](#solution)
@@ -37,8 +38,7 @@ The dataset lives in the `scoop_dash` schema and is small (10 orders, 13 dessert
 | `dessert_recipes` | Standard ingredient IDs for each dessert, stored as comma-separated text |
 | `dessert_ingredients` | Ingredient ID to name lookup |
 
-![Entity Relationship Diagram](erd.svg)
-
+![Entity Relationship Diagram](images/erd.svg)
 ## Repository Files
 
 | File | Contents |
