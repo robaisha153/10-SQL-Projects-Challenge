@@ -1,3 +1,4 @@
+
 ![Scoop Dash banner](images/banner_pink.svg)
 
 # 🍦 Case Study: Scoop Dash
