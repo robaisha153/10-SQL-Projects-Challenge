@@ -10,7 +10,6 @@
 
 - [Business Task](#business-task)
 - [Entity Relationship Diagram](#entity-relationship-diagram)
-- [Repository Files](#repository-files)
 - [Data Cleaning and Transformation](#data-cleaning-and-transformation)
 - [Solution](#solution)
   - [A. Dessert Metrics](#a-dessert-metrics)
