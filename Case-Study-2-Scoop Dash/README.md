@@ -1,7 +1,7 @@
 # 🍔 Case Study #1: QuickBite
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/b876c914-1b4d-46ea-9353-a733419b6643" width="100%" alt="QuickBite - Food Delivery SQL Case Study">
+  <img src="https://github.com/user-attachments/assets/96b05ec2-5412-4433-be94-d46f732da775" width="100%" alt="QuickBite - Food Delivery SQL Case Study">
 </p>
 
 *SQL practice project #2 of my 10 SQL projects series (PostgreSQL).*
@@ -26,7 +26,7 @@ Mia runs an ice cream shop and wants to deliver desserts through freelance "runn
 ## Entity Relationship Diagram
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/c767e0e1-4dd7-43ff-86d6-92d4cd0326cc" width="100%" alt="QuickBite Entity Relationship Diagram">
+  <img src="https://github.com/user-attachments/assets/328f7619-d123-44d4-b4fd-9383670948a3" width="100%" alt="QuickBite Entity Relationship Diagram">
 </p>
 
 ## Repository Files
@@ -1128,8 +1128,7 @@ Revenue is **$85.00** and runner pay is about **$42.46** (121.3 km x $0.35), so 
 ## Dashboard
 
 <p align="center">
-    <img src="https://github.com/user-attachments/assets/c9ffa868-6139-44de-b492-44cf89576886" width="100%" alt="QuickBite Dashboard">
-  </a>
+  <img src="https://github.com/user-attachments/assets/94fd443a-ef02-4f41-9046-2be7c8581b5a" width="100%" alt="QuickBite Dashboard">
 </p>
 
 **Tools:** PostgreSQL and pgAdmin.
