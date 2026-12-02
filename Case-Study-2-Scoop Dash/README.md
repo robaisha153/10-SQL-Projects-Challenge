@@ -1,4 +1,4 @@
-# 🍔 Case Study #1: QuickBite
+# 🍦 Case Study #2: Scoop Dash
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/96b05ec2-5412-4433-be94-d46f732da775" width="100%" alt="QuickBite - Food Delivery SQL Case Study">
@@ -17,6 +17,7 @@
   - [C. Ingredient Optimisation](#c-ingredient-optimisation)
   - [D. Pricing and Ratings](#d-pricing-and-ratings)
 - [SQL Skills Demonstrated](#sql-skills-demonstrated)
+- [Dashboard](#dashboard)
 
 ## Business Task
 
