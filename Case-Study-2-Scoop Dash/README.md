@@ -29,19 +29,6 @@ Mia runs an ice cream shop and wants to deliver desserts through freelance "runn
   <img src="https://github.com/user-attachments/assets/328f7619-d123-44d4-b4fd-9383670948a3" width="100%" alt="QuickBite Entity Relationship Diagram">
 </p>
 
-## Repository Files
-
-| File | Contents |
-|---|---|
-| `scoop_dash_setup.sql` | Creates the schema and loads the dataset |
-| `01_cleaning.sql` | Cleaning queries that build `customer_orders_temp` and `runner_orders_temp` |
-| `02_A_dessert_metrics.sql` | A. Dessert Metrics |
-| `03_B_runner_experience.sql` | B. Runner and Customer Experience |
-| `04_C_ingredient_optimisation.sql` | C. Ingredient Optimisation |
-| `05_D_pricing_ratings.sql` | D. Pricing and Ratings |
-
-**How to run:** run `scoop_dash_setup.sql` first. Every section file also contains its own cleaning block. Temp tables only live for the current session, so run the cleaning block first, in the same query tab.
-
 ## Data Cleaning and Transformation
 
 ### Table: `customer_orders`
