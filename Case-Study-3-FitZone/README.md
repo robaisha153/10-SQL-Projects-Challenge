@@ -1,6 +1,6 @@
-![FitZone banner](images/banner.png)
-
 # 🏋️ Case Study #3: FitZone
+<img width="2560" height="800" alt="fitzone banner" src="https://github.com/user-attachments/assets/4c0e9c84-5b1c-4517-9264-7910d2d33b21" />
+![FitZone banner](images/banner.png)
 
 Project 3 of my **10 SQL Projects Challenge**. It analyses a gym membership business using a synthetic dataset I created.
 
@@ -25,7 +25,8 @@ FitZone is a gym that sells monthly and annual memberships, starting with a 7-da
 | 4 | churn | NULL | Membership cancelled |
 
 ## Entity Relationship Diagram
-![FitZone ERD](images/erd.png)
+![FitZone ERD](images/erd.png)<img width="2000" height="880" alt="ERD fitzone" src="https://github.com/user-attachments/assets/4b04f727-5193-40f8-ab65-6f5e2afca57e" />
+
 
 ## A. Member Journey
 Describe the journeys of 8 sample members.
@@ -388,6 +389,7 @@ GROUP BY group_no;
 </details>
 
 **DAX measures**
+<img width="3001" height="1688" alt="dashboard" src="https://github.com/user-attachments/assets/cf4f2757-0dc2-445f-87e3-8dace6c0b8d6" />
 
 ```dax
 Total Members = DISTINCTCOUNT('fitzone subscriptions'[customer_id])
